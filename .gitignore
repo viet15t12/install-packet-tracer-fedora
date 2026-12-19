@@ -1,0 +1,8 @@
+# Cisco Packet Tracer installers (proprietary, >100MB)
+*.deb
+*.AppImage
+
+# Temporary and log files
+*.log
+*.tmp
+.DS_Store
